@@ -11,8 +11,9 @@ Daily Life of Students at CUTe.
 
 ## Group Members
 1. 蕭德興 (1151433016) - Leader
-2. Member 2
-3. Member 3
+2. 林慶全（1151433019)
+3. 阮孟勇（1151433020）
+
 
 ## Work Distribution
 - Member 1: Planning and filming
